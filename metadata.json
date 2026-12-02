@@ -1,0 +1,10 @@
+{
+  "name": "AgroTrace AI",
+  "description": "Pesticide Use Audit, International MRL Compliance, and Farm-to-Export Traceability Platform for Odisha Horticulture.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
